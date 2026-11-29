@@ -53,8 +53,10 @@ Developer (push code)
 8. Created a web service on Render from the Docker Hub image and connected its deploy hook as a secret.
 9. Tested the whole flow by changing the page text, pushing, and watching the live site update.
 
+
 Extras
-1. Added a badge on the top of my README.md file, which updates itself and demonstrates whether the latest pipeline run passed or failed. 
+1. Added a badge on the top of my README.md file, which updates itself and demonstrates whether the latest pipeline run passed or failed.
+2. Added a .dockerignore to keep the image and the build context clean.
 
 ## Challenges
 
