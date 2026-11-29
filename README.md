@@ -53,6 +53,9 @@ Developer (push code)
 8. Created a web service on Render from the Docker Hub image and connected its deploy hook as a secret.
 9. Tested the whole flow by changing the page text, pushing, and watching the live site update.
 
+Extras
+1. Added a badge on the top of my README.md file, which updates itself and demonstrates whether the latest pipeline run passed or failed. 
+
 ## Challenges
 
 - **Docker permission denied:** `docker run` failed with a permission error. I learned that my user had to be in the `docker` group, added it, and rebooted the VM.
