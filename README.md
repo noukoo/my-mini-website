@@ -1,5 +1,7 @@
 # My Mini Website Pipeline
 
+![Pipeline status](https://github.com/noukoo/my-mini-website/actions/workflows/deploy.yml/badge.svg?branch=main)
+
 This project has been created for educational reasons. The main focus here is pushing the locally created index file to the internet, making it public for all users.
 
 In detail, this is a containerized web page with a fully automated CI/CD pipeline: every push to GitHub builds a Docker image, publishes it to Docker Hub and redeploys the live site.
