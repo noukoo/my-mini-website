@@ -2,3 +2,9 @@
 *.log
 .env
 node_modules/
+.git
+.github
+.gitignore
+.dockerignor
+README.md
+screenshots
