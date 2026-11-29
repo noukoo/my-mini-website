@@ -1,5 +1,7 @@
 # My Mini Website Pipeline
 
+![Pipeline status](https://github.com/noukoo/my-mini-website/actions/workflows/deploy.yml/badge.svg?branch=main)
+
 This project has been created for educational reasons. The main focus here is pushing the locally created index file to the internet, making it public for all users.
 
 In detail, this is a containerized web page with a fully automated CI/CD pipeline: every push to GitHub builds a Docker image, publishes it to Docker Hub and redeploys the live site.
@@ -50,6 +52,9 @@ Developer (push code)
 7. Added an automated test stage that builds and runs the container and checks the page content before anything is published, and tagged each image with its commit ID to allow rollbacks.
 8. Created a web service on Render from the Docker Hub image and connected its deploy hook as a secret.
 9. Tested the whole flow by changing the page text, pushing, and watching the live site update.
+
+Extras
+1. Added a badge on the top of my README.md file, which updates itself and demonstrates whether the latest pipeline run passed or failed. 
 
 ## Challenges
 
